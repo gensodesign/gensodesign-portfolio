@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Artist Portfolio — Your Name</title>
+  <meta name="description" content="Artwork portfolio of Your Name. Digital art, illustrations, concept art, commissions." />
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; line-height:1.5;color:#111;background:#fcfcfc}
+    header{padding:28px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px;background:#fff;border-bottom:1px solid #eee;position:sticky;top:0;z-index:20}
+    .logo{font-weight:700;letter-spacing:0.4px}
+    nav a{margin-left:14px;text-decoration:none;color:#333;font-weight:600;font-size:14px}
+    .hero{display:grid;grid-template-columns:1fr;gap:24px;padding:40px 20px;max-width:1100px;margin:0 auto}
+    .hero-inner{display:flex;flex-direction:column;gap:12px}
+    h1{font-size:28px;margin-bottom:6px}
+    p.lead{color:#555;max-width:70ch}
+    .cta{margin-top:12px}
+    .btn{display:inline-block;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:700;background:#111;color:#fff}
+    .gallery{max-width:1100px;margin:28px auto;padding:0 20px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .tile{background:#fff;border-radius:8px;overflow:hidden;cursor:pointer;box-shadow:0 6px 18px rgba(8,8,8,0.06);transition:transform .18s}
+    .tile img{width:100%;height:220px;object-fit:cover;display:block}
+    .tile:hover{transform:translateY(-6px)}
+    .tile .meta{padding:10px 12px}
+    .meta h3{font-size:15px;margin-bottom:6px}
+    .meta p{font-size:13px;color:#666}
+    .modal{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,0.6);z-index:100;padding:20px}
+    .modal.open{display:flex}
+    .modal-content{background:#fff;border-radius:10px;max-width:1100px;width:100%;max-height:90vh;overflow:auto}
+    .modal-image{width:100%;height:60vh;object-fit:contain;background:#000}
+    .modal-body{padding:16px}
+    .split{max-width:1100px;margin:28px auto;padding:0 20px;display:grid;grid-template-columns:1fr 340px;gap:18px}
+    .about{background:#fff;padding:18px;border-radius:8px;box-shadow:0 6px 18px rgba(8,8,8,0.04)}
+    .contact{background:#fff;padding:18px;border-radius:8px;box-shadow:0 6px 18px rgba(8,8,8,0.04)}
+    footer{padding:22px 20px;text-align:center;color:#777;font-size:14px;margin-top:28px}
+    @media (max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.split{grid-template-columns:1fr}}
+    @media (max-width:520px){.gallery{grid-template-columns:1fr}.hero{padding:28px 16px}h1{font-size:22px}}
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Your Name</div>
+  <nav>
+    <a href="#work">Work</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <h1>Art & Illustration — Your Name</h1>
+    <p class="lead">Main digital artist hoon — illustrations, concept art, aur commissions leta hoon. Yahan mera selected work hai.</p>
+    <div class="cta">
+      <a class="btn" href="#contact">Hire / Contact</a>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="gallery">
+
+    <div class="tile">
+      <img src="images/art1.jpg" alt="Artwork 1">
+      <div class="meta">
+        <h3>Artwork Title 1</h3>
+        <p>Digital Painting</p>
+      </div>
+    </div>
+
+    <div class="tile">
+      <img src="images/art2.jpg" alt="Artwork 2">
+      <div class="meta">
+        <h3>Artwork Title 2</h3>
+        <p>Character Design</p>
+      </div>
+    </div>
+
+    <div class="tile">
+      <img src="images/art3.jpg" alt="Artwork 3">
+      <div class="meta">
+        <h3>Artwork Title 3</h3>
+        <p>Illustration</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="split" id="about">
+  <div class="about">
+    <h2>About</h2>
+    <p style="margin-top:10px;color:#555">Main Your Name hoon — digital artist aur illustrator. Character art, concept art aur commissions karta hoon.</p>
+  </div>
+
+  <aside class="contact" id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:your@email.com">your@email.com</a></p>
+    <p>Instagram: <a href="https://instagram.com/yourhandle">@yourhandle</a></p>
+  </aside>
+</section>
+
+<footer>
+  © <span id="year"></span> Your Name — All rights reserved.
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
